@@ -4,7 +4,7 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { useI18n } from '@/lib/i18n';
 
 export default function Curriculum({ course, onPreview }) {
-  const { t, tr } = useI18n();
+  const { t, tr, lang } = useI18n();
   const reduce = useReducedMotion();
   const [open, setOpen] = useState(0);
   let counter = 0;
@@ -52,7 +52,7 @@ export default function Curriculum({ course, onPreview }) {
                           {tr(lesson.t)}
                           {free && <em className="lesson-free">{t('course.lessonFree')}</em>}
                         </span>
-                        <span className="lesson-time">{lesson.m}′</span>
+                        <span className="lesson-time">{lesson.m}{lang === 'ar' ? 'د' : 'm'}</span>
                         {free ? (
                           <button type="button" className="lesson-play is-free" onClick={onPreview} aria-label={t('common.watchPreview')}>
                             <svg viewBox="0 0 20 20" width="12" height="12" fill="currentColor" aria-hidden="true">
