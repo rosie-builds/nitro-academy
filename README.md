@@ -49,7 +49,65 @@ GitHub Pages serves the `gh-pages` branch.
 
 Captured on the live URL at 1440 and 390 in both languages.
 
-<!-- SCREENSHOTS -->
+### Home, Arabic (default, RTL)
+
+![Home page in Arabic](screenshots/01-home-ar-desktop.png)
+Arabic loads first: RTL layout, El Messiri headings over IBM Plex Sans Arabic body text, the instructor portrait as the lesson player.
+
+### Home, English
+
+![Home page in English](screenshots/02-home-en-desktop.png)
+The toggle flips direction, swaps every string and persists in localStorage.
+
+### Courses catalogue
+
+![Courses catalogue](screenshots/03-courses-en-desktop.png)
+Ten courses, live search, track chips, level and language filters, sorting.
+
+![Courses filtered to the AI track](screenshots/04-courses-filter-en-desktop.png)
+Filtering to "AI & automation" narrows the list to two courses and the count and reset control update.
+
+### Course page
+
+![Course page](screenshots/05-course-en-desktop.png)
+Outcomes, facts, the free-preview control and a sticky price card with the demo enrolment note.
+
+### Curriculum
+
+![Curriculum accordion](screenshots/06-curriculum-en-desktop.png)
+Four modules per course, lesson durations, a free-preview lesson and locked lessons.
+
+### About
+
+![About page in Arabic](screenshots/07-about-ar-desktop.png)
+His story, the portrait he sent, and the work listed on his portfolio.
+
+### Pricing
+
+![Pricing page](screenshots/08-pricing-en-desktop.png)
+Monthly and yearly toggle, three plans, FAQ below.
+
+### Free lesson
+
+![Free lesson page in Arabic](screenshots/09-free-ar-desktop.png)
+A full free lesson plus the lead form with track interest and newsletter opt-in.
+
+### Contact and booking
+
+![Contact page](screenshots/10-contact-en-desktop.png)
+Day and time chips pick a session; submitting returns a demo reference.
+
+### Mobile
+
+![Home on mobile in Arabic](screenshots/11-home-ar-mobile.png)
+390px, Arabic: hero copy, 2x2 stats and the player card.
+
+![Course page on mobile](screenshots/12-course-en-mobile.png)
+390px, English: the course hero stacks and the price card follows.
+
+![Offline page](screenshots/13-offline-en-mobile.png)
+The service worker's offline fallback, cached and reachable without a connection.
+
 
 ## Notes
 
