@@ -245,6 +245,7 @@ html[dir='rtl'] .eyebrow-sm { letter-spacing: 0; text-transform: none; font-size
   gap: clamp(32px, 5vw, 64px); align-items: center;
 }
 .hero-copy h1 { margin: 18px 0 18px; max-width: 20ch; }
+html[dir='rtl'] .hero-copy h1 { font-size: clamp(2.05rem, 4.5vw, 3.35rem); max-width: 22ch; }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
 .hero-stats {
   display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -273,8 +274,8 @@ html[dir='rtl'] .eyebrow-sm { letter-spacing: 0; text-transform: none; font-size
 }
 .player-badge i { width: 6px; height: 6px; border-radius: 50%; background: #52e0a4; box-shadow: 0 0 0 3px rgba(82, 224, 164, 0.18); }
 .play-btn {
-  position: absolute; inset: 0; margin: auto;
-  width: 62px; height: 62px; border-radius: 50%;
+  position: absolute; inset-inline: 0; bottom: 15%; margin-inline: auto;
+  width: 56px; height: 56px; border-radius: 50%;
   display: grid; place-items: center;
   background: rgba(255, 59, 47, 0.94); color: #fff;
   box-shadow: 0 20px 44px -16px rgba(255, 59, 47, 0.9);
