@@ -1,0 +1,24 @@
+{
+  "name": "Nitro Academy — أكاديمية نايترو",
+  "short_name": "Nitro Academy",
+  "description": "كورسات برمجة وSaaS وذكاء اصطناعي وVibe Coding مع محمد نايترو.",
+  "id": "/nitro-academy/",
+  "start_url": "/nitro-academy/",
+  "scope": "/nitro-academy/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#07070A",
+  "theme_color": "#07070A",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "/nitro-academy/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/nitro-academy/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/nitro-academy/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "الكورسات", "url": "/nitro-academy/courses/" },
+    { "name": "درس مجاني", "url": "/nitro-academy/free/" }
+  ]
+}
